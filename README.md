@@ -16,11 +16,15 @@ A metodologia contempla desde a análise exploratória dos dados até a reconstr
 
 ## Download da base de dados
 
-Devido ao tamanho do arquivo, a base de dados original não está incluída neste repositório.
+Devido ao tamanho do arquivo, a base de dados original não está incluída neste repositório. Para obtê-la, siga os passos abaixo:
 
-Para obtê-la, acesse o [repositório oficial FORCE 2020](https://github.com/equinor/force-ml-2020-wells), baixe o arquivo `train.csv` e coloque-o na pasta `dados/` do projeto, de modo que seu caminho seja `dados/train.csv`. 
+1. Acesse o [repositório oficial da competição FORCE 2020](https://github.com/bolgebrygg/Force-2020-Machine-Learning-competition/tree/master/lithology_competition/data).
+2. Baixe o arquivo [train.zip](https://github.com/bolgebrygg/Force-2020-Machine-Learning-competition/blob/master/lithology_competition/data/train.zip).
+3. Descompacte o arquivo baixado.
+4. Coloque o arquivo `train.csv` na pasta `dados/` do projeto.
+5. Certifique-se de que o caminho do arquivo seja `dados/train.csv`.
 
-Após essa etapa, os notebooks poderão ser executados na ordem numérica apresentada no repositório.
+Após a instalação das dependências e a inclusão da base de dados, os notebooks poderão ser executados em ordem numérica, do 01 ao 05.
 
 ## Objetivos
 
