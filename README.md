@@ -415,11 +415,8 @@ A reconstrução das lacunas naturais demonstrou a viabilidade computacional da 
 
 ## Referências
 
-- [FORCE 2020 Machine Learning Contest — Well Logs](https://github.com/equinor/force-ml-2020-wells)
-- [FORCE 2020 Well Log and Lithofacies Dataset — Zenodo](https://doi.org/10.5281/zenodo.4351156)
 - SCHUSTER, Gerard T. *Machine Learning Methods in Geoscience*. Versão de 29 de março de 2022.
 - FORCE 2020 Machine Learning Competition.
-- [Base de dados utilizada no projeto (train.csv)](dados/train.csv).
 - [Repositório original da base de dados](https://github.com/equinor/force-ml-2020-wells).
 
 Lithofacies data was provided by the FORCE Machine Learning competition with well logs and seismic 2020.
