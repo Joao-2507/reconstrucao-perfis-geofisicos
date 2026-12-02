@@ -14,6 +14,14 @@ O trabalho concentra-se na reconstrução do perfil sônico compressional (DTC),
 
 A metodologia contempla desde a análise exploratória dos dados até a reconstrução de lacunas reais em poços, considerando diferentes cenários de disponibilidade dos atributos auxiliares.
 
+## Download da base de dados
+
+Devido ao tamanho do arquivo, a base de dados original não está incluída neste repositório.
+
+Para obtê-la, acesse o [repositório oficial FORCE 2020](https://github.com/equinor/force-ml-2020-wells), baixe o arquivo `train.csv` e coloque-o na pasta `dados/` do projeto, de modo que seu caminho seja `dados/train.csv`. 
+
+Após essa etapa, os notebooks poderão ser executados na ordem numérica apresentada no repositório.
+
 ## Objetivos
 
 - Investigar a relação entre os atributos geofísicos e o perfil DTC.
