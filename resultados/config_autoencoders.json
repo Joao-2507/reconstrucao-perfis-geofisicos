@@ -1,0 +1,57 @@
+{
+    "versao_pre_processamento": 2,
+    "seed": 42,
+    "epochs": 100,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "patience": 10,
+    "tamanho_janela": 128,
+    "perfis": [
+        "GR",
+        "RDEP",
+        "RMED",
+        "RHOB",
+        "NPHI",
+        "CALI",
+        "DTC"
+    ],
+    "mascaras": [
+        "MASK_GR",
+        "MASK_RDEP",
+        "MASK_RMED",
+        "MASK_RHOB",
+        "MASK_NPHI",
+        "MASK_CALI",
+        "MASK_DTC"
+    ],
+    "percentuais": [
+        10,
+        30,
+        50,
+        100
+    ],
+    "sementes_experimentos": [
+        42,
+        123,
+        202,
+        456,
+        789
+    ],
+    "usar_profundidade": true,
+    "atributo_profundidade": "DEPTH_NORM",
+    "canais_entrada": 15,
+    "canais_saida": 7,
+    "configuracao_dae": {
+        "nome": "DAE_loss_dtc_profundidade",
+        "usar_profundidade": true,
+        "loss": "DTC_ocultado"
+    },
+    "loss_dae": "DTC_ocultado",
+    "peso_dtc": 3,
+    "criterio_selecao": "RMSE validacao com ausencia completa",
+    "rmse_validacao": 9.767800941009396,
+    "epocas_ae": 100,
+    "epocas_dae": 40,
+    "parametros_ae": 9519,
+    "parametros_dae": 9519
+}

@@ -1,0 +1,49 @@
+{
+    "seed": 42,
+    "valores_k": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+    ],
+    "total_configuracoes": 76,
+    "variancia_minima_pca": 0.95,
+    "divisoes_validacao_cruzada": 5,
+    "agrupamento_validacao": "WELL",
+    "melhores_k_silhouette": {
+        "Sem mascaras": 2,
+        "Com mascaras": 2,
+        "Sem mascaras + PCA": 2,
+        "Com mascaras + PCA": 2
+    },
+    "melhor_configuracao_rmse": "Sem mascaras",
+    "melhor_k_rmse": 2,
+    "melhor_rmse": 9.767800941009396,
+    "rmse_rf_referencia": 10.219487151140802,
+    "rmse_dae_referencia": 9.767800941009396,
+    "configuracao_principal": "Com mascaras",
+    "k_principal": 2,
+    "componentes_pca": {
+        "Sem mascaras + PCA": 5,
+        "Com mascaras + PCA": 7
+    },
+    "variancia_preservada_pca": {
+        "Sem mascaras + PCA": 0.974725604057312,
+        "Com mascaras + PCA": 0.9582138657569885
+    }
+}

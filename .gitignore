@@ -1,0 +1,38 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Configuracoes locais
+.vscode/
+.idea/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+
+# Base de dados original
+/dados/train.csv
+
+# Arquivos temporarios
+*.tmp
+*.temp
+*.log
+notebook05-*/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

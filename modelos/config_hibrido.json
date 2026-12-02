@@ -1,0 +1,78 @@
+{
+    "versao_pre_processamento": 2,
+    "seed": 42,
+    "numero_clusters": 2,
+    "numero_clusters_sem_mascaras": 2,
+    "atributos_cluster": [
+        "GR",
+        "RDEP",
+        "RMED",
+        "RHOB",
+        "NPHI",
+        "CALI",
+        "MASK_GR",
+        "MASK_RDEP",
+        "MASK_RMED",
+        "MASK_RHOB",
+        "MASK_NPHI",
+        "MASK_CALI"
+    ],
+    "adjusted_rand_index": 0.9094885933382058,
+    "min_amostras": 100,
+    "min_pocos": 3,
+    "criterio_selecao": "Menor RMSE na validacao",
+    "cenario_selecao": "Ausencia completa do DTC",
+    "modelo_global": "DAE",
+    "estrategia_selecionada": "Hibrido por disponibilidade",
+    "coluna_estrategia_final": "DTC_HIBRIDO_PADRAO",
+    "melhores_modelos": {
+        "0": "DAE",
+        "1": "DAE"
+    },
+    "melhores_padroes": {
+        "7": "DAE",
+        "23": "DAE",
+        "31": "DAE",
+        "35": "RF",
+        "39": "DAE",
+        "43": "DAE",
+        "47": "DAE",
+        "51": "DAE",
+        "55": "RF",
+        "59": "DAE",
+        "63": "DAE"
+    },
+    "entradas_rf": [
+        "GR",
+        "RDEP",
+        "RMED",
+        "RHOB",
+        "NPHI",
+        "CALI",
+        "DEPTH_NORM"
+    ],
+    "entradas_linear": [
+        "GR",
+        "RDEP",
+        "RMED",
+        "RHOB",
+        "NPHI",
+        "CALI",
+        "MASK_GR",
+        "MASK_RDEP",
+        "MASK_RMED",
+        "MASK_RHOB",
+        "MASK_NPHI",
+        "MASK_CALI",
+        "DEPTH_NORM"
+    ],
+    "dae_usa_profundidade": true,
+    "preservar_dtc_conhecido": true,
+    "sementes_estresse": [
+        42,
+        123,
+        202,
+        456,
+        789
+    ]
+}
