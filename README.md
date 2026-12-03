@@ -6,6 +6,9 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
 ![Status](https://img.shields.io/badge/Status-Concluído-green)
 
+##
+Autor: João Victor Salústio
+
 ## Sobre o projeto
 
 Este projeto foi desenvolvido no contexto acadêmico da Universidade Federal do Rio Grande do Norte (UFRN), com o objetivo de aplicar técnicas de Machine Learning e Deep Learning à reconstrução de perfis geofísicos de poços.
